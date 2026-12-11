@@ -830,10 +830,10 @@ The enhanced design adds one new view file and splits responsibility more clearl
    - Update check in Settings view
    - File: update `Package.swift` or Xcode SPM dependencies
 
-6. **AGENTS.md and README**
+6. **CLAUDE.md and README**
    - Build instructions, architecture overview, how to run tests
    - How to capture new test fixtures
-   - Files: `AGENTS.md`, `README.md`
+   - Files: `CLAUDE.md`, `README.md`
 
 **Success criteria:**
 - All tests pass
@@ -912,7 +912,7 @@ TotalRecall/
 │   ├── PRD.md
 │   └── RESEARCH.md
 │
-├── AGENTS.md
+├── CLAUDE.md
 └── README.md
 ```
 

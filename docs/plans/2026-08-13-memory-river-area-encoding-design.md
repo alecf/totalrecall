@@ -185,5 +185,5 @@ holds the step until the deadband clears; zero-resident groups do not divide by
 zero.
 
 **Docs** — the architecture block and the Memory River design-decision bullet
-in `CLAUDE.md` describe the vertical-fill encoding, as may `README.md` and the
+in `AGENTS.md` describe the vertical-fill encoding, as may `README.md` and the
 `site/` feature copy. All three need rewriting to the area encoding.
